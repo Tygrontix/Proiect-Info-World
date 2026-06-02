@@ -1,0 +1,24 @@
+<section>
+    <div class="container_angajati">
+        <div class="hl"></div>
+        <h1>> Angajati</h1>
+        <p>Pagina angajatilor, pentru gestionarea informațiilor despre angajați.</p>
+        <section>
+            <p>Sectiune angajati: </p>
+            <div class="hl"></div>
+                <div class="display_angajati">
+                    <div class="card_info_angajat">
+                        <img class="imagine_angajat" src="/assets/imagini/add_angajat.png">
+                        <p>Adauga un angajat nou</p>
+                    </div>
+                    @for (angajat of InfoAngajat(); track $index) {
+                        <div class="card_info_angajat">
+                            <img  class="imagine_angajat" [src]="angajat.imagine || '/assets/imagini/default_profile_icon.png'">
+                            <p> {{ angajat.nume }} - {{ angajat.varsta }}</p>
+                        </div>  
+                    }
+                </div>
+            <div class="hl"></div>
+        </section>
+    </div>
+</section>

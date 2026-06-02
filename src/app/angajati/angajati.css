@@ -1,0 +1,74 @@
+.container_angajati {
+    background: linear-gradient(#C7AB59, #1b1124 95%);
+    margin: 0px;
+    padding: 5px;
+    padding-bottom: 2000px;
+    margin-top:250px;
+    color:#1b1124;
+}
+
+.container_angajati h1 {
+    margin: 20px 60px;
+    text-shadow: 0px 0px 10px #1b1124;
+}
+
+.container_angajati p {
+    margin: 20px 60px;
+    text-shadow: 0px 0px 10px #1b1124;
+}
+
+.hl {
+    height: 1px;
+    box-shadow: 0px 0px 10px black;
+    background-color: #1b1124;
+    margin: 10px 40px;
+}
+
+.display_angajati {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    max-width: 1400px;
+    margin: auto;
+    padding: 10px;
+}
+
+.card_info_angajat {
+    width: 300px;
+    height: 50px;
+    color: #C7AB59;
+    text-shadow: 2px 2px 10px #DED2A8;
+    background: linear-gradient(#1b1124, #342145 99%);
+    box-shadow: -6px 10px 12px #130E0C;
+    margin: 20px 20px;
+    padding: 20px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.card_info_angajat:hover {
+    transform: scale(1.05);
+    box-shadow: -16px 20px 22px #130E0C;
+    background: linear-gradient(#130E0C, #230039 99%);
+}
+
+.card_info_angajat p{
+    color: #C7AB59;
+    margin: 0px 20px;
+    letter-spacing: 0px;
+    text-shadow: 2px 2px 10px #DED2A8;
+    transition: all 0.3s ease;
+}
+
+.card_info_angajat:hover p{
+    color: #DED2A8;
+    letter-spacing: 0.5px;
+}
+
+.imagine_angajat {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+}
